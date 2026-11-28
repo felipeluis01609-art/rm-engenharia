@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engenharia Civil | R&M Engenharia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="Logo R&M Engenharia"></a>
+            <a href="index.html#portfolio" class="btn-primary">Voltar ao Início</a>
+        </div>
+    </header>
+
+    <section class="pagina-detalhe">
+        <div class="container">
+            <span class="tag">Portfólio Especializado</span>
+            <h1 class="detalhe-titulo">Engenharia Civil</h1>
+
+            <!-- Carrossel -->
+            <div class="carrossel-container">
+                <button class="carrossel-btn prev" onclick="mudarSlide(-1)">&#10094;</button>
+                
+                <div class="carrossel-slide active">
+                    <img src="https://unsplash.com" alt="Obra 1">
+                    <p class="legenda-foto">Etapa 1: Execução de fundação e estrutura em concreto armado.</p>
+                </div>
+
+                <div class="carrossel-slide">
+                    <img src="https://unsplash.com" alt="Obra 2">
+                    <p class="legenda-foto">Etapa 2: Acompanhamento técnico de alvenaria e cobertura.</p>
+                </div>
+
+                <div class="carrossel-slide">
+                    <img src="https://unsplash.com" alt="Obra 3">
+                    <p class="legenda-foto">Etapa 3: Acabamento final e vistoria de entrega ao cliente.</p>
+                </div>
+
+                <button class="carrossel-btn next" onclick="mudarSlide(1)">&#10095;</button>
+            </div>
+
+            <div class="detalhe-texto-geral">
+                <h3>Sobre nossa atuação em Engenharia Civil</h3>
+                <p>Atuamos desde a concepção dos projetos arquitetônicos e estruturais até a execução e gerenciamento completo da obra, sempre com emissão de ART e rigoroso controle de qualidade.</p>
+                <a href="index.html#contato" class="btn-primary" style="margin-top: 25px;">Solicitar Orçamento Civil</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
