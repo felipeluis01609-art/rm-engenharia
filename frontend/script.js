@@ -34,7 +34,7 @@ if (formContato) {
             console.log('Backend não respondeu, seguindo para WhatsApp.');
         }
 
-        const numeroWhatsApp = '5519999999999'; // Substitua pelo número real
+        const numeroWhatsApp = '5519992361654';
         const texto = `Olá! Vim pelo site da *R&M Engenharia*.\n\n*Nome:* ${dados.nome}\n*Telefone:* ${dados.telefone}\n*Área:* ${dados.area}\n*Necessidade:* ${dados.mensagem}`;
         window.open(`https://wa.me{numeroWhatsApp}?text=${encodeURIComponent(texto)}`, '_blank');
     });
