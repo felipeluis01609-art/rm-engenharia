@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>R&M Engenharia | Engenharia Civil e Elétrica</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
     <link rel="stylesheet" href="style.css">
-    <!-- Fonte moderna do Google Fonts -->
     <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="icon" type="image/png" href="img/logo.png.png">
 </head>
 <body>
 
@@ -15,10 +14,9 @@
     <header class="header">
         <div class="container header-content">
             <a href="#" class="logo">
-                <img src="img/logo.png.png" alt="Logo R&M Engenharia">
+                <img src="img/logo.png" alt="Logo R&M Engenharia">
             </a>
             
-            <!-- Botão Menu Celular -->
             <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
                 &#9776;
             </button>
@@ -56,7 +54,6 @@
             <p class="section-subtitle">Atuação especializada para obras residenciais, comerciais e industriais.</p>
             
             <div class="servicos-grid">
-                <!-- Card Civil -->
                 <div class="servico-card">
                     <h3>Engenharia Civil</h3>
                     <ul>
@@ -67,7 +64,6 @@
                     </ul>
                 </div>
 
-                <!-- Card Elétrica -->
                 <div class="servico-card">
                     <h3>Engenharia Elétrica</h3>
                     <ul>
@@ -102,8 +98,7 @@
         </div>
     </section>
 
-    
-        <!-- Portfólio / Obras Realizadas -->
+    <!-- Portfólio / Obras Realizadas -->
     <section id="portfolio" class="portfolio">
         <div class="container">
             <h2 class="section-title">Obras e Projetos Realizados</h2>
@@ -140,7 +135,6 @@
         </div>
     </section>
 
-
     <!-- Sobre Nós -->
     <section id="sobre" class="sobre">
         <div class="container sobre-content">
@@ -152,11 +146,9 @@
     </section>
 
     <!-- Contato e Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
             <div class="footer-info">
-                <h3>Entre em Contato</h3>
-                <p>Solicite uma avaliação ou tire suas dúvidas diretamente com nossa equipe técnica.</p>
-                <p><strong>WhatsApp:</strong> (19) 99236-1654</p>
-                            <div class="footer-info">
                 <h3>Entre em Contato</h3>
                 <p>Solicite uma avaliação ou tire suas dúvidas diretamente com nossa equipe técnica.</p>
                 <p><strong>WhatsApp:</strong> (19) 99236-1654</p>
@@ -165,11 +157,6 @@
                 <p><strong>Registro CREA:</strong> XXXXXXXXXX</p>
             </div>
 
-                <p><strong>Atendimento:</strong> Valinhos, Campinas e Região</p>
-                <p><strong>Registro CREA:</strong> XXXXXXXXXX</p>
-            </div>
-
-            <!-- Formulário conectado ao script.js -->
             <form class="footer-form" id="form-contato">
                 <input type="text" id="nome" placeholder="Seu Nome" required>
                 <input type="tel" id="telefone" placeholder="Seu Telefone / WhatsApp" required>
@@ -195,4 +182,6 @@
         </svg>
     </a>
 
-    <!-- Conexão com o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
