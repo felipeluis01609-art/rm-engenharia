@@ -23,7 +23,7 @@ if (formContato) {
             mensagem: document.getElementById('mensagem').value
         };
 
-        // Envia para o servidor Node.js (aparecerá no terminal do VS Code)
+        // Envia para o servidor Node.js
         try {
             await fetch('/api/contato', {
                 method: 'POST',
@@ -36,7 +36,8 @@ if (formContato) {
 
         const numeroWhatsApp = '5519992361654';
         const texto = `Olá! Vim pelo site da *R&M Engenharia*.\n\n*Nome:* ${dados.nome}\n*Telefone:* ${dados.telefone}\n*Área:* ${dados.area}\n*Necessidade:* ${dados.mensagem}`;
-        window.open(`https://wa.me{numeroWhatsApp}?text=${encodeURIComponent(texto)}`, '_blank');
+        
+        window.open(`https://whatsapp.com{numeroWhatsApp}&text=${encodeURIComponent(texto)}`, '_blank');
     });
 }
 
