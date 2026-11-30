@@ -4,10 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Engenharia Elétrica | R&M Engenharia</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
     <link rel="stylesheet" href="style.css">
     <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
+
     <header class="header">
         <div class="container header-content">
             <a href="index.html" class="logo"><img src="img/logo.png" alt="Logo R&M Engenharia"></a>
@@ -18,19 +20,39 @@
     <section class="pagina-detalhe">
         <div class="container">
             <span class="tag">Portfólio Especializado</span>
-            <h1 class="detalhe-titulo">Engenharia Elétrica</h1>
+            <h1 class="detalhe-titulo">Adequação de Quadro Elétrico (NR-10)</h1>
 
-            <div class="foto-unica-box">
-                <img src="https://unsplash.com" alt="Quadro Elétrico">
-                <p class="legenda-foto">Montagem e adequação de quadro elétrico conforme normas NR-10 e NBR 5410.</p>
+            <!-- Carrossel de Imagens -->
+            <div class="carrossel-container">
+                <button class="carrossel-btn prev" onclick="mudarSlide(-1)">&#10094;</button>
+                
+                <div class="carrossel-slide active">
+                    <img src="https://unsplash.com" alt="Montagem de Quadro Elétrico">
+                    <p class="legenda-foto">Etapa 1: Organização interna, barramento e dimensionamento de disjuntores.</p>
+                </div>
+
+                <div class="carrossel-slide">
+                    <img src="https://unsplash.com" alt="Painel Industrial">
+                    <p class="legenda-foto">Etapa 2: Identificação completa de circuitos e sinalização de segurança (NR-10).</p>
+                </div>
+
+                <div class="carrossel-slide">
+                    <img src="https://unsplash.com" alt="Testes e Medições">
+                    <p class="legenda-foto">Etapa 3: Testes de isolamento, balanceamento de fases e emissão de laudo.</p>
+                </div>
+
+                <button class="carrossel-btn next" onclick="mudarSlide(1)">&#10095;</button>
             </div>
 
+            <!-- Texto Geral -->
             <div class="detalhe-texto-geral">
                 <h3>Segurança e Eficiência em Instalações Elétricas</h3>
-                <p>Desenvolvemos projetos elétricos, montagem de painéis, balanceamento de cargas e manutenção preventiva para residências, comércios e indústrias, evitando sobrecargas e garantindo proteção patrimonial.</p>
+                <p>Desenvolvemos projetos elétricos de baixa e média tensão, montagem de painéis, balanceamento de cargas e manutenção preventiva para residências, comércios e indústrias. Todas as intervenções seguem rigorosamente as normas da ABNT (NBR 5410) e NR-10 para evitar sobrecargas e garantir a proteção patrimonial.</p>
                 <a href="index.html#contato" class="btn-primary" style="margin-top: 25px;">Solicitar Orçamento Elétrico</a>
             </div>
         </div>
     </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
